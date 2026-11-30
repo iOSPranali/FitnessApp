@@ -23,7 +23,7 @@ struct MainTabView: View {
                     Text("Workouts")
                 }
 
-          //  ProgressViewScreen()
+           ProgressViewScreen()
                 .tabItem {
                     Image(systemName: "chart.bar.fill")
                     Text("Progress")
